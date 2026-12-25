@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **Archived / Migrated to Monorepo**: This repository has been migrated into [`syswonder/robonix`](https://github.com/syswonder/robonix/tree/dev) (`dev` branch) and is frozen for archival. All future development, bug fixes, and issues are tracked in the monorepo.
+>
+> - **New location**: [`primitives/arm/beingbeyond_d1/`](https://github.com/syswonder/robonix/tree/dev/primitives/arm/beingbeyond_d1/)
+> - **Merged PR(s)**: [#479](https://github.com/syswonder/robonix/pull/479) (`0f47d0dad7`)
+> - **Last standalone version**: `main` @ `a979014ed6`
+>
+> **How to switch**:
+> 1. Clone or pull `syswonder/robonix` (`dev` branch) and export `ROBONIX_SOURCE_PATH="$(pwd -P)"`.
+> 2. In your `robonix_manifest.yaml`, replace the `url`/`branch` entry for this repository with `path: ${ROBONIX_SOURCE_PATH}/primitives/arm/beingbeyond_d1`.
+
 # primitive-beingbeyond-d1-arm-rbnx
 
 *[中文版](./README_CN.md)*
