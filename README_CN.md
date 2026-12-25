@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **仓库已迁移并准备归档**：本仓库已迁入主仓 [`syswonder/robonix`](https://github.com/syswonder/robonix/tree/dev)（`dev` 分支），后续不再在原仓更新。新功能、修复与 Issue 请统一在主仓跟进。
+>
+> - **新主仓目录**：[`primitives/arm/beingbeyond_d1/`](https://github.com/syswonder/robonix/tree/dev/primitives/arm/beingbeyond_d1/)
+> - **已合并主仓 PR**：[#479](https://github.com/syswonder/robonix/pull/479)（`0f47d0dad7`）
+> - **本仓最后可用版本**：`main` @ `a979014ed6`
+>
+> **切换步骤**：
+> 1. 拉取 `syswonder/robonix` 的 `dev` 分支并在主仓根目录执行 `export ROBONIX_SOURCE_PATH="$(pwd -P)"`。
+> 2. 在部署清单 `robonix_manifest.yaml` 中移除本原仓的 `url`/`branch`，改为 `path: ${ROBONIX_SOURCE_PATH}/primitives/arm/beingbeyond_d1`。
+
 # primitive-beingbeyond-d1-arm-rbnx
 
 *[English](./README.md)*
